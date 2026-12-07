@@ -9,11 +9,12 @@
   },
   "scripts": {
     "start": "ts-node src/index.ts",
-    "build": "tsc -p ."
+    "build": "tsc -p . && node -e \"require('fs').chmodSync('lib/index.js', 0o755)\"",
+    "test": "node --test test/*.test.cjs"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/marton78/envgineer.git"
+    "url": "git+https://github.com/media4care/envgineer.git"
   },
   "keywords": [
     "dotenv",
@@ -28,16 +29,20 @@
   "author": "Márton Danóczy <marton78@gmail.com>",
   "license": "MIT",
   "bugs": {
-    "url": "https://github.com/marton78/envgineer/issues"
+    "url": "https://github.com/media4care/envgineer/issues"
   },
-  "homepage": "https://github.com/marton78/envgineer#readme",
+  "homepage": "https://github.com/media4care/envgineer#readme",
   "dependencies": {
-    "readline-sync": "^1.4.10"
+    "readline-sync": "1.4.10"
   },
   "devDependencies": {
     "@types/node": "^13.7.4",
     "@types/readline-sync": "^1.4.3",
     "ts-node": "^8.6.2",
     "typescript": "^3.8.2"
-  }
+  },
+  "files": [
+    "lib",
+    "src"
+  ]
 }
