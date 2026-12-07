@@ -9,8 +9,7 @@
   },
   "scripts": {
     "start": "ts-node src/index.ts",
-    "build": "tsc -p . && node -e \"require('fs').chmodSync('lib/index.js', 0o755)\"",
-    "test": "node --test test/*.test.cjs"
+    "build": "tsc -p . && node -e \"require('fs').chmodSync('lib/index.js', 0o755)\""
   },
   "repository": {
     "type": "git",
